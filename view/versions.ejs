@@ -31,7 +31,14 @@
           </tr>
           <tr>
             <td>更新内容</td>
-            <td><%- versionIndex[i].detail %></td>
+            <td class="update-detail-cell">
+              <div class="update-detail collapsed">
+                <div class="update-detail-content">
+                  <%- versionIndex[i].detail %>
+                </div>
+              </div>
+              <button type="button" class="update-detail-toggle collapsed"></button>
+            </td>
           </tr>
         </tbody>
       </table>
@@ -39,6 +46,7 @@
     </section>
   </main>
   <%- include component/footer.ejs %>
+  <script src="<%= rootPath %>function.js"></script>
 </body>
 
 </html>
