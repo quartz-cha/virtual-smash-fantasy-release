@@ -1,4 +1,8 @@
 {
   "collections": [
+    {
+      "id": "download-gift",
+      "label": "キャラ参戦応募コード"
+    }
   ]
 }
