@@ -2,6 +2,24 @@ import { News } from "../../../src/types";
 
 export const index: News[] = [
   {
+    "id": "oikmjoihnoiuiohnvsole",
+    "date": "2026/12/01",
+    "title": "キャラクター参戦募集企画を開始しました",
+    "abstruct": "キャラクター参戦募集企画を開始しました。たくさんの応募をお待ちしています。",
+    "detail": "キャラクター参戦募集企画を開始しました。たくさんの応募をお待ちしています。<br><br><a href=\"https://forms.gle/uZuZkys9SzXmRF3a6\">Googleフォームで応募</a>",
+    "tags": [],
+    "files": []
+  },
+  {
+    "id": "uiyeghrbknvgiushugem",
+    "date": "2026/12/01",
+    "title": "v2.0.0をリリースしました",
+    "abstruct": "最新のバージョンをリリースしました。ダウンロードページから最新版をダウンロードしてください。",
+    "detail": "最新のバージョンをリリースしました。ダウンロードページから最新版をダウンロードしてください。<br><br><a href=\"../download\">ダウンロードページ</a><br><a href=\"../versions\">更新内容</a>",
+    "tags": [],
+    "files": []
+  },
+  {
     "id": "rtfyguryfehbibviwew",
     "date": "2026/05/13",
     "title": "コントローラー接続ガイド",
