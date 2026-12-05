@@ -2,6 +2,11 @@ import { VersionInfo } from "../../../src/types";
 
 export const index: VersionInfo[] = [
   {
+    "version": "v2.1.0",
+    "date": "2026/12/05",
+    "detail": "・コンピューターが稀につかみやシールドを連打してしまうことがある問題を修正しました。"
+  },
+  {
     "version": "v2.0.0",
     "date": "2026/12/04",
     "detail": "・アイテムあり対戦を追加しました。<br>\
