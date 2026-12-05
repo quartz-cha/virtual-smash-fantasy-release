@@ -2,6 +2,15 @@ import { News } from "../../../src/types";
 
 export const index: News[] = [
   {
+    "id": "uyijoenwhfwiufweopkj",
+    "date": "2026/12/05",
+    "title": "v2.1.0をリリースしました",
+    "abstruct": "最新のバージョンをリリースしました。ダウンロードページから最新版をダウンロードしてください。",
+    "detail": "最新のバージョンをリリースしました。ダウンロードページから最新版をダウンロードしてください。<br><br><a href=\"../download\">ダウンロードページ</a><br><a href=\"../versions\">更新内容</a>",
+    "tags": [],
+    "files": []
+  },
+  {
     "id": "oikmjoihnoiuiohnvsole",
     "date": "2026/12/01",
     "title": "キャラクター参戦募集企画を開始しました",
